@@ -19,7 +19,7 @@ if __name__ == "__main__":
     unit = 'phone'
  
     # 実験ディレクトリ
-    exp_dir = './exp_train_small'
+    exp_dir = './exp_train_large'
     
     # デコード結果が格納されているディレクトリ
     decoded_dir = os.path.join(exp_dir, 
