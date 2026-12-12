@@ -82,7 +82,7 @@ if __name__ == "__main__":
     unknown_token = '<unk>'
 
     # ラベルファイルの存在するフォルダ
-    label_dir_train = '../data/label/train_small'
+    label_dir_train = '../data/label/train_large'
     label_dir_dev = '../data/label/dev'
     label_dir_test = '../data/label/test'
 
