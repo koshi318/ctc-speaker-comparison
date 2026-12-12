@@ -9,7 +9,7 @@
 - 本Forkでは `05ctc/01_get_token.py` と `05ctc/02_train_ctc.py` を `train_large` （学習4,500発話）へ変更済み．
 - `05ctc/02_train_ctc.py` を実行し，`05ctc/exp_train_large/phone_model_ctc/best_model.pt` を生成すること．
 - `03_decode_ctc.py` と `04_scoring.py` は変更する必要がない．今回の50発話比較は下記の専用スクリプトで行う．
-- Python標準の `wave` で読み取れる**モノラル・16-bit PCM・非圧縮WAV**で男性50文を用意すること．サンプリング周波数は **48kHzまたは16kHz**．24-bitやステレオの場合はLogic Pro等で16-bitモノラルに書き出し直すこと．
+- Python標準の `wave` で読み取れる**モノラル・16-bit PCM・非圧縮WAV**で男性50文を用意すること．サンプリング周波数は **44.1kHz，48kHzまたは16kHz**．24-bitやステレオの場合はLogic Pro等で16-bitモノラルに書き出し直すこと．
 - `BASIC5000_0001` ～ `BASIC5000_0050` と同じ文を，番号を合わせて**一文ごとに**録音すること．発話内容を変更した場合は元のラベルは流用できない．
 
 ## 男性の録音ファイルの配置（研究室PC）
