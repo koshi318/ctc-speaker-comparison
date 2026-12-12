@@ -75,7 +75,7 @@ if __name__ == "__main__":
     unit = 'phone'
 
     # 学習データの特徴量(feats.scp)が存在するディレクトリ
-    feat_dir_train = '../01compute_features/fbank/train_small'
+    feat_dir_train = '../01compute_features/fbank/train_large'
     # 開発データの特徴量(Feats.scp)が存在するディレクトリ
     feat_dir_dev = '../01compute_features/fbank/dev'
 
