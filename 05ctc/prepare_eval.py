@@ -5,7 +5,7 @@ Run from repository root:
     python3 05ctc/prepare_eval.py
 
 Male files: data/male_recordings/MALE_0001.wav ... MALE_0050.wav
-Requirements: mono, uncompressed 16-bit PCM WAV, 16kHz or 48kHz.
+Requirements: mono, uncompressed 16-bit PCM WAV, 16kHz, 44.1kHz or 48kHz.
 """
 from pathlib import Path
 import sys
@@ -60,8 +60,8 @@ def load_male_wav(source, destination):
         raise ValueError(
             str(source) + ": export mono, uncompressed, 16-bit PCM WAV"
         )
-    if rate not in (16000, 48000):
-        raise ValueError(str(source) + ": expected 16000 or 48000 Hz; got " + str(rate))
+    if rate not in (16000, 44100, 48000):
+        raise ValueError(str(source) + ": expected 16000, 44100 or 48000 Hz; got " + str(rate))
     samples = np.frombuffer(raw, dtype="<i2").astype(np.float64)
     if len(samples) < int(rate * .05):
         raise ValueError(str(source) + ": recording is too short")
