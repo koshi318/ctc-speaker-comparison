@@ -65,7 +65,7 @@ if __name__ == "__main__":
     unit = 'phone'
 
     # 実験ディレクトリ
-    exp_dir = './exp_train_small'
+    exp_dir = './exp_train_large'
 
     # 評価データの特徴量(feats.scp)が存在するディレクトリ
     feat_dir_test = '../01compute_features/fbank/test'
